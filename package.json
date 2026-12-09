@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Full MERN Stack Clothing Exchange & Swap Marketplace with Fair Value Calculator, Location Matching, Real-time Negotiation Chat, and Admin Control Panel.",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "scripts": {
     "install:all": "npm --prefix backend install && npm --prefix frontend install",
